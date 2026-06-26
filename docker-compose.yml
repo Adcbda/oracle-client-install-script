@@ -1,0 +1,14 @@
+services:
+  oracle11g:
+    # Oracle Database 11g Express Edition Release 11.2.0.2.0 - 64bit Production
+    image: oracleinanutshell/oracle-xe-11g
+    container_name: oracle11g
+    ports:
+      - "1521:1521"
+    environment:
+      ORACLE_ALLOW_REMOTE: "true"
+    volumes:
+      - oracle11g-data:/u01/app/oracle
+
+volumes:
+  oracle11g-data:
